@@ -1,0 +1,1 @@
+# solana-game-store-registry
